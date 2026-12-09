@@ -1,0 +1,6 @@
+wallet.sqlite3
+wallet.sqlite3-shm
+wallet.sqlite3-wal
+wallets.json
+wallets.json.tmp
+__pycache__/
